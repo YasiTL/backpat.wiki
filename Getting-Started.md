@@ -1,7 +1,10 @@
 # Installation
 You will need to install the following to get started. Follow the installation directions at each link:
+
 [NodeJS](https://nodejs.org/en/)
+
 [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
 [Yarn](https://classic.yarnpkg.com/en/docs/install/#windows-stable)
 
 To make sure Node, Git, and yarn are properly installed by typing the following commands in a terminal window. Each command should return the version number.
