@@ -9,4 +9,4 @@ Account Created - Account created on the website through firebase
 Available for Pairing- Waivers have been signed on the dashboard after the account has been made
 Paired - Currently paired with 1 or more tutors
 
-* Students do not need "Waivers Signed" Status, as their account does not need to go through manual review by administrators. After waivers are signed, students are immediately ready for pairing.
+*Students do not need "Waivers Signed" Status, as their account does not need to go through manual review by administrators. After waivers are signed, students are immediately ready for pairing.
