@@ -9,5 +9,7 @@ We use git flow as our main workflow pattern. Git flow can be read about in deta
     - Verbose branch names are best.
 4. Push your branch to github `git push -u origin <BRANCH NAME HERE>`
 5. Make changes and use `git add .`, `git commit -m`, and `git push` flow to push changes
-6. When changes are complete, make a pull request into main
+    - Commit messages should always be reasonably descriptive.
+    - Commit very often. Push often.
+6. When changes are complete, make a [pull request](https://github.com/YasiTL/backpat/wiki/Pull-Request-Format) into main
 7. Delete your branch on github once the pull request has been approved.
