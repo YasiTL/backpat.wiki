@@ -23,3 +23,6 @@ To make sure Node, Git, and yarn are properly installed by typing the following 
 3. Type `cd backpat`
 4. Run `yarn start`
 5. Open a new tab pointing to http://localhost:3000/
+
+# Learn about our processes
+[Learn about our branching & feature workflow](https://github.com/YasiTL/backpat/wiki/Our-Workflow)
