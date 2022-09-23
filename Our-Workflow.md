@@ -1,4 +1,4 @@
-We use git flow as our main workflow pattern. Git flow can be read about in detail [here](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). Put simply, branches are created for each feature, and subsequently merged back into master once the feature is completed and reviewed. Here is a breakdown of the steps you should take to create a new feature
+We use git flow as our main workflow pattern. Git flow can be read about in detail [here](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). Put simply, branches are created for each feature and subsequently merged back into main once the feature is completed and reviewed. Here is a breakdown of the steps you should take to create a new feature
 
 1. Checkout the main branch: `git checkout main` 
 2. Pull latest changes from the main branch `git pull`
